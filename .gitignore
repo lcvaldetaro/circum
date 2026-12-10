@@ -1,0 +1,25 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+**/build/
+**/bin/
+**/.gradle/
+**/.idea/
+**/*.klib
+**/.DS_Store
+
+# Private agent notes (kept in the owner's workspace, not published)
+/.agents/

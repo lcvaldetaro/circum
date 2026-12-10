@@ -1,0 +1,42 @@
+[versions]
+compileSdk = "37"
+targetSdk = "37"
+minSdk = "24"
+versionCode = "210"
+versionName = "2.3.1"
+
+agp = "9.5.1"
+koinCompose = "4.2.2"
+koinCore = "4.2.2"
+kotlinxCoroutinesCore = "1.11.0"
+lifecycleViewmodel = "2.11.0"
+kotlin = "2.4.21"
+appcompat = "1.8.0"
+googleServices = "4.6.0"
+activityCompose = "1.13.0"
+jetbrainsCompose = "1.12.2"
+
+# Add versions for ads-lib and publishing
+mavenPublishVersion = "0.37.0"
+nmcpVersion = "1.6.2"
+
+[libraries]
+androidx-lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycleViewmodel" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+koin-compose = { module = "io.insert-koin:koin-compose", version.ref = "koinCompose" }
+koin-core = { module = "io.insert-koin:koin-core", version.ref = "koinCore" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutinesCore" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+
+# Add KMP and publishing plugins
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+compose = { id = "org.jetbrains.compose", version.ref = "jetbrainsCompose" }
+maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "mavenPublishVersion" }
+nmcp = { id = "com.gradleup.nmcp", version.ref = "nmcpVersion" }
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
